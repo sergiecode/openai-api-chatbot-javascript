@@ -1,0 +1,19 @@
+{
+  "name": "openai-api-chatbot-javascript",
+  "version": "1.0.0",
+  "description": "A minimal JavaScript console terminal chat app using OpenAI API",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js"
+  },
+  "keywords": ["openai", "api", "chatbot", "console", "javascript"],
+  "author": "Sergie Code",
+  "license": "MIT",
+  "dependencies": {
+    "openai": "^4.52.7",
+    "dotenv": "^16.4.5",
+    "readline": "^1.3.0"
+  }
+}
